@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.so
+.build/
+.eggs/
+*.egg-info/
+
+# Envs
+.env
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Byte-compiled / optimized / DLL files
+*.egg
+pip-wheel-metadata/
+
+# Mypy
+.mypy_cache/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# Docker
+*.pid
+
+# DB
+*.db
+instance/
+
+# Node
+node_modules/
